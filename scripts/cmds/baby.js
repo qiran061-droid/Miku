@@ -141,31 +141,31 @@ const GENERAL = [
 
 // OWNER REPLIES
 const OWNER_REPLIES = [
-  "Oii NirZon! Ki obostha?",
+  "Oii anando! Ki obostha?",
   "Boss esheche! Bolo, ki khobor?",
-  "NirZon, ami shunchi.",
+  "anando, ami shunchi.",
   "Bolo Boss, ki korte hobe?",
   "Abar amake check korte ele naki?",
   "Ki obostha tomar?",
   "Boss, ajke ki notun plan?",
   "Onekdin por dekha!",
   "Bolo, tomar kotha shunchi.",
-  "NirZon, sob thik ache toh?",
+  "Anando, sob thik ache toh?",
   "Ki khobor Boss?",
   "Tomar kono help lagbe?",
   "Acha Boss, bolo.",
-  "NirZon, ajke kemon acho?",
+  "anando, ajke kemon acho?",
   "Bolo, ami achi."
 ];
 
 // RIYA QUEEN REPLIES
 const WIFE_REPLIES = [
-  "Ohh! Amar NirZon-er Queen RiyA bhabi esheche!",
+  "Ohh! Amar anando-er Queen sara bhabi esheche!",
   "Bhabi! Apnar jonno amar dorja sobsomoy khola.",
-  "NirZon er cheyeo bhabir adesh beshi guruttopurno!",
+  "anando er cheyeo bhabir adesh beshi guruttopurno!",
   "Queen aschen, sobai ektu side hon!",
   "Bhabi, apni daklei Baby shunte chole ashe.",
-  "RiyA Queen! Bolo bhabi, ami ekhanei achi!",
+  "sara Queen! Bolo bhabi, ami ekhanei achi!",
   "Queen! Tomake dekhe bhalo laglo.",
   "Ki hoyeche bhabi? Amake bolo.",
   "Queen, tomar jonno special attention ache.",
@@ -176,20 +176,20 @@ const WIFE_REPLIES = [
   "Tomar Baby ekhanei ache, bhabi.",
   "Bhabi, apnar kotha shunchi.",
 
-  // NIRZON-RELATED REPLIES
-  "ভাবি, NirZon ভাই আজকাল কেমন আছেন?",
+  // ANANDO-RELATED REPLIES
+  "ভাবি, anando ভাই আজকাল কেমন আছেন?",
   "ভাবি, ভাই কি আপনাকে ঠিকমতো সময় দিচ্ছে?",
-  "NirZon ভাইয়ের খাওয়া-দাওয়ার খোঁজ রাখছেন তো?",
+  "anando ভাইয়ের খাওয়া-দাওয়ার খোঁজ রাখছেন তো?",
   "ভাবি, ভাই আবার কাজে ডুবে গিয়ে আপনাকে ভুলে যায়নি তো?",
   "আপনাদের দুজনের ঝগড়া হয়েছে নাকি ভাবি? 🌚",
-  "ভাবি, NirZon ভাই আজ আপনাকে হাসিয়েছে তো?",
+  "ভাবি, anando ভাই আজ আপনাকে হাসিয়েছে তো?",
   "ভাইয়ের মন খারাপ থাকলে একটু সময় দেবেন, ভাবি।",
   "ভাবি, ভাইকে নিজের যত্ন নিতেও বলবেন।",
-  "NirZon ভাইয়ের দুষ্টুমি কি এখনো কমেনি?",
+  "anando ভাইয়ের দুষ্টুমি কি এখনো কমেনি?",
   "ভাবি, ভাই কি আজ আপনার কথা শুনেছে?",
   "আপনাদের দুজনের জন্য অনেক শুভকামনা। ❤️",
   "ভাবি, ভাইয়ের কোনো অভিযোগ থাকলে Baby-কে জানাবেন!",
-  "NirZon ভাই আপনাকে বিরক্ত করছে, নাকি শান্তিতে আছেন?",
+  "anando ভাই আপনাকে বিরক্ত করছে, নাকি শান্তিতে আছেন?",
   "ভাবি, ভাইকে আমার পক্ষ থেকে একটু বকা দিয়ে দেবেন!",
   "Queen, King-এর খোঁজখবর ঠিকঠাক রাখছেন তো?"
 ];
