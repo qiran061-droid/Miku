@@ -18,15 +18,15 @@ module.exports = {
   onStart: async function ({ api, event }) {
     const ownerText = 
 `╭─ 👑 Oᴡɴᴇʀ Iɴғᴏ 👑 ─╮
-│ 👤 Nᴀᴍᴇ       : NɪʀZᴏɴ Isʟᴀᴍ
-│ 🧸 Nɪᴄᴋ       : Nɪʀᴏᴏ
+│ 👤 Nᴀᴍᴇ       : AHOSANUL
+│ 🧸 Nɪᴄᴋ       : AHOSANUL
 │ 🎂 Aɢᴇ        : 22+
-│ 💼 Pʀᴏғᴇssɪᴏɴ : Jᴏʙ & Sɪɴɢɪɴɢ
-│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : PɪɴɢɴA, Sᴀʀɪsʜᴀʙᴀʀɪ
+│ 💼 Pʀᴏғᴇssɪᴏɴ : koitam na
+│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : nai 
 │ 💞 Rᴇʟᴀᴛɪᴏɴsʜɪᴘ : Sɪɴɢʟᴇ
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
-│ 📘 facebook : https://www.facebook.com/61561645647195
-│ 💬 Messanger: https://m.me/61561645647195 
+│ 📘 facebook : 
+│ 💬 Messanger: 
 ╰────────────────╯`;
 
     const cacheDir = path.join(__dirname, "cache");
